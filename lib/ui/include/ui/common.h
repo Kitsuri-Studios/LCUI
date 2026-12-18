@@ -36,7 +36,7 @@
 #endif
 #endif
 
-#if defined(_WIN32) && !defined(__cplusplus)
+#if defined(_WIN32) && defined(_MSC_VER) && !defined(__cplusplus)
 #define LIBUI_INLINE __inline
 #else
 #define LIBUI_INLINE static inline

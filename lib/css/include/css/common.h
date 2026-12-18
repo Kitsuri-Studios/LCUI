@@ -32,7 +32,7 @@
 #endif
 #endif
 
-#if defined(_WIN32) && !defined(__cplusplus)
+#if defined(_WIN32) && defined(_MSC_VER) && !defined(__cplusplus)
 #define LIBCSS_INLINE __inline
 #else
 #define LIBCSS_INLINE static inline

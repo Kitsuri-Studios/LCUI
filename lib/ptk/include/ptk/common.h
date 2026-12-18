@@ -32,7 +32,7 @@
 #endif
 #endif
 
-#if defined(_WIN32) && !defined(__cplusplus)
+#if defined(_WIN32) && defined(_MSC_VER) && !defined(__cplusplus)
 #define PTK_INLINE __inline
 #else
 #define PTK_INLINE static inline

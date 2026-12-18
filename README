@@ -1,3 +1,12 @@
-Please read the file `README.md`.
-  
-请阅读中文版的README文件：`README.zh-cn.md`.
+LCUI
+
+This tree is a slim LCUI build.
+
+Original project: LCUI by Liu Chao
+https://github.com/lc-soft/LCUI
+
+License: MIT. See LICENSE.TXT.
+
+Kept sources are the widget, font, XML, and window pieces Kassandra
+needs. Docs, examples, tests, and unused widgets were removed.
+Windows MinGW builds use static inline instead of __inline outside MSVC.
